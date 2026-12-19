@@ -130,7 +130,7 @@ Fig. 7.2 Agents communicate and interact in various ways
 - hierarchical
 - custom
 
-# 8 Memory Management/内存管理
+# 8 Memory Management/记忆管理
 
 - Practical Applications and Use Cases  
 - Hands-On Code: Memory Management in Google Agent Developer Kit (ADK)/实战代码示例：Google 智能体开发套件(ADK)中的内存管理
@@ -227,7 +227,7 @@ Fig. 7.2 Agents communicate and interact in various ways
 - Practical Applications and Use Cases
 - Reasoning Techniques/推理技术
   - CoT(Chain-of-Thought)/思维链
-  - ToT(Tree-of-Thought)/四位数
+  - ToT(Tree-of-Thought)/思维树
   - self-correction/self-refinement/自我纠错/自我改进
   - PALMs(Program-Aided Language Models)/程序辅助语言模型
   - RLVR(Reinforcement Learning with Verificable Rewards)/可验证奖励强化学习
