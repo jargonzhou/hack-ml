@@ -10,8 +10,7 @@
 > * Open source, commercially usable - BSD license
 
 # Concepts
-
-> TODO: from 'User Guide'
+* https://scikit-learn.org/stable/user_guide.html
 
 1. Supervised learning
 2. Unsupervised learning
@@ -172,6 +171,9 @@ from sklearn.preprocessing import FunctionTransformer
     - generators for classification, clustering, regression, manifold learning, decomposition
   - others datasets: sample JPEG images, svmlight/libsvm format, openml.org repositry, external datasets(Numpy array, SciPy sparse matrix)
 * API: https://scikit-learn.org/stable/api/sklearn.datasets.html
+
+# Metrics
+
 
 # FAQ
 * [Crafting a minimal reproducer for scikit-learn](https://scikit-learn.org/stable/developers/minimal_reproducer.html)

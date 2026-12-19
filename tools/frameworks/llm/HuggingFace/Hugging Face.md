@@ -175,10 +175,34 @@ Accelerate is a library that enables the same PyTorch code to be run across any 
 
 ### AWS Trainium & Inferentia
 ### Google TPUs
-### TRL
+### TRL(Transformers Reinforcement Learning)/Transformer强化学习
 * https://huggingface.co/docs/trl/index
 
-TRL(Transformers Reinforcement Learning/Transformer强化学习) is a full stack library where we provide a set of tools to train transformer language models with methods like Supervised Fine-Tuning (SFT)/监督式微调, Group Relative Policy Optimization (GRPO)/组相对策略优化, Direct Preference Optimization (DPO)/直接偏好优化, Reward Modeling/奖励模型, and more. The library is integrated with 🤗 transformers.
+TRL is a full stack library where we provide a set of tools to train transformer language models with methods like Supervised Fine-Tuning (SFT)/监督式微调, Group Relative Policy Optimization (GRPO)/组相对策略优化, Direct Preference Optimization (DPO)/直接偏好优化, Reward Modeling/奖励模型, and more. The library is integrated with 🤗 transformers.
+
+Online methods
+- GRPOTrainer
+- RLOOTrainer
+- OnlineDPOTrainer
+- NashMDTrainer
+- PPOTrainer
+- XPOTrainer
+
+Offline methods
+- SFTTrainer
+- DPOTrainer
+- BCOTrainer
+- CPOTrainer
+- KTOTrainer
+- ORPOTrainer
+
+Reward modeling
+- RewardTrainer
+- PRMTrainer
+
+Knowledge distillation
+- GKDTrainer
+- MiniLLMTrainer
 
 ### Safetensors
 * https://huggingface.co/docs/safetensors/index
